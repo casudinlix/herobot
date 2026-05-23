@@ -30,7 +30,7 @@
         "@whiskeysockets/baileys": "^6.7.17",
         "chart.js": "^4.4.7",
         "dotenv": "^16.4.5",
-        "express": "^4.21.0",
+        "express": "^4.22.2",
         "mysql-baileys": "^1.5.1",
         "mysql2": "^3.14.1",
         "qrcode": "^1.5.4",
